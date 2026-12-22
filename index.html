@@ -321,20 +321,37 @@
   .staff-card .role{color:var(--coral-deep);font-weight:700;font-size:.88rem;margin-top:4px;}
   .staff-card p{color:var(--ink-soft);font-size:.9rem;margin-top:8px;}
 
-  /* ---------- GALERIA ---------- */
-  .gallery{background:var(--white);}
-  .gallery-grid{
-    margin-top:50px;display:grid;grid-template-columns:repeat(4,1fr);
-    grid-auto-rows:150px;gap:14px;
-  }
-  .gallery-grid > div{
-    border-radius:18px;overflow:hidden;position:relative;
-  }
-  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:.4s;}
-  .gallery-grid > div:hover img{transform:scale(1.08);}
-  .g-1{grid-column:span 2;grid-row:span 2;}
-  .g-2{grid-column:span 2;}
-  .g-color{display:flex;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:700;color:var(--white);font-size:1.1rem;text-align:center;padding:10px;}
+  <!-- GALERIA -->
+<section class="gallery" id="galeria">
+  <div class="wrap">
+    <div class="eyebrow">Galeria</div>
+    <h2 class="section-title">Zobacz Krainę Misia</h2>
+    <p class="section-lead">Zapraszamy do obejrzenia wnętrz i otoczenia naszego żłobka.</p>
+    <div class="gallery-grid">
+      <div class="g-1">
+        <img src="budynek-zlobka.webp" alt="Budynek żłobka" loading="lazy">
+      </div>
+      <div class="g-2">
+        <img src="plac-zabaw.webp" alt="Plac zabaw" loading="lazy">
+      </div>
+      <div class="g-2">
+        <img src="9683ddeb-38b9-4d18-9875-8efcaf9a038c.jpg" alt="Sala zabaw" loading="lazy">
+      </div>
+      <div>
+        <img src="989c70a7-50da-4d14-8ebe-148f2d2b6e0b.jpg" alt="Szatnia żłobka" loading="lazy">
+      </div>
+      <div>
+        <img src="20b525c1-5a8b-4d45-b294-765eca078734.jpg" alt="Łazienka" loading="lazy">
+      </div>
+      <div>
+        <img src="5560dcc8-e3ad-4b95-889c-5083950f71e6.jpg" alt="Wózkownia" loading="lazy">
+      </div>
+      <div>
+        <img src="789369916_1795108788734761_3530285095742248470_n.jpg" alt="Wnętrze żłobka" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
 
   /* ---------- AKTUALNOŚCI ---------- */
   .news{background:var(--cream);}
