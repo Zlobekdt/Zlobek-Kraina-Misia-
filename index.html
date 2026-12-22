@@ -321,34 +321,83 @@
   .staff-card .role{color:var(--coral-deep);font-weight:700;font-size:.88rem;margin-top:4px;}
   .staff-card p{color:var(--ink-soft);font-size:.9rem;margin-top:8px;}
 
-  <!-- GALERIA -->
+ <!-- GALERIA -->
+<style>
+.km-photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 40px;
+}
+.km-photo {
+  flex: 0 1 calc((100% - 48px) / 3);
+  display: block;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #E8E2D6;
+  border-radius: 22px;
+  box-shadow: 0 5px 16px #4A403810;
+  text-decoration: none;
+  color: #4A4038;
+}
+.km-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #FAF6EE;
+}
+.km-photo span {
+  display: block;
+  padding: 16px;
+  text-align: center;
+  font-weight: 700;
+}
+.km-photo:hover {
+  box-shadow: 0 8px 24px #4A403825;
+}
+@media (max-width: 850px) {
+  .km-photo { flex-basis: calc((100% - 24px) / 2); }
+}
+@media (max-width: 520px) {
+  .km-photo { flex-basis: 100%; }
+}
+</style>
 <section class="gallery" id="galeria">
   <div class="wrap">
     <div class="eyebrow">Galeria</div>
     <h2 class="section-title">Zobacz Krainę Misia</h2>
-    <p class="section-lead">Zapraszamy do obejrzenia wnętrz i otoczenia naszego żłobka.</p>
-    <div class="gallery-grid">
-      <div class="g-1">
+    <p class="section-lead">Poznaj wnętrza i otoczenie naszego żłobka. Kliknij zdjęcie, aby je powiększyć.</p>
+    <div class="km-photo-grid">
+      <a class="km-photo" href="budynek-zlobka.webp" target="_blank" rel="noopener">
         <img src="budynek-zlobka.webp" alt="Budynek żłobka" loading="lazy">
-      </div>
-      <div class="g-2">
+        <span>Budynek żłobka</span>
+      </a>
+      <a class="km-photo" href="plac-zabaw.webp" target="_blank" rel="noopener">
         <img src="plac-zabaw.webp" alt="Plac zabaw" loading="lazy">
-      </div>
-      <div class="g-2">
-        <img src="9683ddeb-38b9-4d18-9875-8efcaf9a038c.jpg" alt="Sala zabaw" loading="lazy">
-      </div>
-      <div>
-        <img src="989c70a7-50da-4d14-8ebe-148f2d2b6e0b.jpg" alt="Szatnia żłobka" loading="lazy">
-      </div>
-      <div>
+        <span>Plac zabaw</span>
+      </a>
+      <a class="km-photo" href="9683ddeb-38b9-4d14-8ebe-148f2d2b6e0b.jpg" target="_blank" rel="noopener">
+        <img src="9683ddeb-38b9-4d14-8ebe-148f2d2b6e0b.jpg" alt="Sala zabaw" loading="lazy">
+        <span>Sala zabaw</span>
+      </a>
+      <a class="km-photo" href="989c70a7-50da-4d14-8ebe-148f2d2b6e0b.jpg" target="_blank" rel="noopener">
+        <img src="989c70a7-50da-4d14-8ebe-148f2d2b6e0b.jpg" alt="Szatnia" loading="lazy">
+        <span>Szatnia</span>
+      </a>
+      <a class="km-photo" href="20b525c1-5a8b-4d45-b294-765eca078734.jpg" target="_blank" rel="noopener">
         <img src="20b525c1-5a8b-4d45-b294-765eca078734.jpg" alt="Łazienka" loading="lazy">
-      </div>
-      <div>
+        <span>Łazienka</span>
+      </a>
+      <a class="km-photo" href="5560dcc8-e3ad-4b95-889c-5083950f71e6.jpg" target="_blank" rel="noopener">
         <img src="5560dcc8-e3ad-4b95-889c-5083950f71e6.jpg" alt="Wózkownia" loading="lazy">
-      </div>
-      <div>
+        <span>Wózkownia</span>
+      </a>
+      <a class="km-photo" href="789369916_1795108788734761_3530285095742248470_n.jpg" target="_blank" rel="noopener">
         <img src="789369916_1795108788734761_3530285095742248470_n.jpg" alt="Wnętrze żłobka" loading="lazy">
-      </div>
+        <span>Wnętrze żłobka</span>
+      </a>
     </div>
   </div>
 </section>
